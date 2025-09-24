@@ -1,0 +1,12 @@
+.terraform/
+.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/key.json
+terraform/terraform.tfvars
+ansible/ansible.cfg
+ansible/inventory
+ansible/group_vars
+.DS_Store
+.vscode
+.idea
